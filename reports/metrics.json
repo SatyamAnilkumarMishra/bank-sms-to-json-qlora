@@ -1,0 +1,79 @@
+{
+  "test_heldout_templates": {
+    "regex": {
+      "num_examples": 600,
+      "valid_json_rate": 1.0,
+      "full_record_exact_match": 0.375,
+      "micro_f1": 0.8725,
+      "micro_precision": 0.8734,
+      "micro_recall": 0.8716,
+      "per_field": {
+        "is_transaction": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 518,
+          "fp": 0,
+          "fn": 0,
+          "exact_match": 1.0
+        },
+        "amount": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 518,
+          "fp": 0,
+          "fn": 0,
+          "exact_match": 1.0
+        },
+        "type": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 518,
+          "fp": 0,
+          "fn": 0,
+          "exact_match": 1.0
+        },
+        "merchant": {
+          "precision": 0.7162,
+          "recall": 0.7066,
+          "f1": 0.7114,
+          "tp": 366,
+          "fp": 145,
+          "fn": 152,
+          "exact_match": 0.7467
+        },
+        "date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 334,
+          "fp": 0,
+          "fn": 0,
+          "exact_match": 1.0
+        },
+        "payment_mode": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 518,
+          "fp": 0,
+          "fn": 0,
+          "exact_match": 1.0
+        },
+        "category": {
+          "precision": 0.4402,
+          "recall": 0.4402,
+          "f1": 0.4402,
+          "tp": 228,
+          "fp": 290,
+          "fn": 290,
+          "exact_match": 0.5167
+        }
+      },
+      "avg_latency_ms": 0.088,
+      "peak_gpu_mem_mb": 0.0
+    }
+  }
+}

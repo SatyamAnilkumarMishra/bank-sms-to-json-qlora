@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install core and dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pydantic==2.10.6 fastapi==0.115.8 uvicorn==0.34.0 pytest==8.3.4 httpx==0.28.1 ruff==0.9.6
+      - name: Run ruff
+        run: ruff check src tests scripts
+      - name: Run pytest
+        run: pytest -v
